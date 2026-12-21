@@ -208,14 +208,14 @@ main>section,main>article{animation:enter .3s ease both}
 
 /* Experience */
 .xp{list-style:none;margin:0;padding:0 0 3rem}
-.xp li{display:grid;grid-template-columns:11rem minmax(0,1fr);gap:1rem 2.5rem;padding-block:2.2rem;border-top:1px solid var(--sage)}
+.xp > li{display:grid;grid-template-columns:11rem minmax(0,1fr);gap:1rem 2.5rem;padding-block:2.2rem;border-top:1px solid var(--sage)}
 .xp .when{font-family:var(--serif);font-size:1.5rem;font-weight:600;color:var(--burgundy)}
 .xp .kind{display:block;font-family:var(--sans);font-size:.92rem;color:var(--ink-soft);font-weight:600;margin-top:.2rem}
 .xp h2{font-size:1.75rem;margin-bottom:.2rem}
 .xp .place{font-weight:700;color:var(--ink-soft);margin-bottom:.9rem}
 .xp p{max-width:42rem}
 .xp .tags{margin:1rem 0}
-@media(max-width:700px){.xp li{grid-template-columns:1fr}}
+@media(max-width:700px){.xp > li{grid-template-columns:1fr}}
 
 /* Skills */
 .skills{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:clamp(1.5rem,4vw,4rem);padding-bottom:3rem}
