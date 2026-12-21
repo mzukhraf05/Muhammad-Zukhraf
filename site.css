@@ -1,0 +1,67 @@
+/* Final layer: loads after styles.css and premium.css. Fixes the modal, photos and adds new sections. */
+:root{--lime:#7B1C31;--bg:#F6F4EF;--panel:#F6F4EF;--panel2:#F6F4EF;--line:#F6F4EF;--text:#F6F4EF;--soft:rgba(122,147,138,0.18)}
+
+/* 1. Certificate and image pop-ups: proper dark panel with readable text */
+.overlay{background:rgba(246,244,239,0.86)}
+.dialog{background:var(--panel)!important;color:var(--text)!important;border:1px solid rgba(27,48,34,0.18);box-shadow:0 30px 110px rgba(27,48,34,0.14)}
+.dialog h2,.dialog h3,.dialog h4,.dialog p,.dialog strong,.dialog .field-note{color:var(--text)!important}
+.dialog .muted,.dialog .field-note{color:var(--soft)!important}
+.dialog h2{font-size:1.15rem;letter-spacing:.02em;font-weight:700}
+.dialog .eyebrow{color:var(--lime)!important}
+.dialog .close-btn{background:var(--lime)!important;color:#1B3022!important;border:0!important;font-weight:800;line-height:1;display:grid;place-items:center;cursor:pointer;flex:none}
+.dialog .close-btn:hover{background:#7B1C31!important}
+.preview-layout .preview-image,.gallery-stage{background:#F6F4EF;border:1px solid var(--line);border-radius:14px;padding:12px;display:grid;place-items:center}
+.preview-layout .preview-image img{border-radius:8px;background:#F6F4EF;box-shadow:0 10px 40px rgba(27,48,34,0.14)}
+.gallery-stage img{max-width:100%;max-height:68vh;object-fit:contain;border-radius:8px;background:#F6F4EF}
+.preview-meta h3{font-size:1.7rem;line-height:1.15;margin:.3rem 0 .4rem}
+.preview-meta .btn{display:flex;justify-content:center}
+.preview-arrows button{background:transparent!important;color:var(--text)!important;border:1px solid rgba(27,48,34,0.18)!important;font-weight:700;cursor:pointer}
+.preview-arrows button:hover{background:var(--lime)!important;color:#1B3022!important;border-color:var(--lime)!important}
+.compare-columns article{background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:18px}
+.dialog .global-search{background:#F6F4EF;color:var(--text);border:1px solid rgba(27,48,34,0.18)}
+.search-result{background:var(--panel2)!important;color:var(--text)!important;border:1px solid var(--line)!important}
+.search-result:hover{border-color:var(--lime)!important}
+.search-result small{color:var(--soft)!important}
+
+/* 2. About photos: same size, both framed on the person */
+.photo-collage{height:auto!important;display:grid!important;grid-template-columns:1fr 1fr;gap:16px;align-items:start;max-width:680px;margin:0 0 0 auto!important}
+.photo-collage .photocard,.photo-collage .photocard:nth-child(1),.photo-collage .photocard:nth-child(2){position:relative!important;width:100%!important;height:auto!important;aspect-ratio:4/5.2;margin:0!important;transform:none!important;border-radius:20px!important;border:1px solid rgba(27,48,34,0.18)!important;overflow:hidden;background:#F6F4EF}
+.photo-collage .photocard:nth-child(2){margin-top:44px!important}
+.photo-collage .photocard img{width:100%;height:100%;object-fit:cover}
+.photo-collage .photocard:nth-child(1) img{object-position:50% 25%!important}
+.photo-collage .photocard:nth-child(2) img,.photo-collage img.snake-photo{object-position:50% 100%!important}
+.approach-grid span{color:var(--lime)!important}
+@media(max-width:700px){.photo-collage{gap:10px}.photo-collage .photocard:nth-child(2){margin-top:26px!important}}
+
+/* 3. Hero and new sections */
+.hero-name{line-height:1.02!important;font-size:clamp(2.9rem,6vw,5.3rem)!important;letter-spacing:-.045em!important}
+.hero-name span{white-space:nowrap}
+.hero-description{max-width:34rem;font-size:1.12rem;color:#1B3022}
+.hero-buttons{flex-wrap:wrap;gap:12px}
+.hero-mini{display:flex;flex-wrap:wrap;gap:8px 10px;margin-top:26px}
+.hero-mini span{border:1px solid rgba(27,48,34,0.18);border-radius:999px;padding:7px 14px;font-size:.84rem;color:var(--soft);background:#F6F4EF}
+.hero-floating b{display:block;font-size:1.15rem;line-height:1.15;color:var(--lime)!important}
+.stat-strip{background:#F6F4EF;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.stat-grid>div{padding:26px 24px;border-left:1px solid var(--line)}
+.stat-grid>div:first-child{border-left:0;padding-left:0}
+.stat-grid b{display:block;font-size:clamp(1.8rem,3.2vw,2.6rem);letter-spacing:-.04em;color:var(--lime);line-height:1.1}
+.stat-grid span{color:var(--soft);font-size:.92rem}
+@media(max-width:800px){.stat-grid{grid-template-columns:1fr 1fr}.stat-grid>div{padding:18px 14px;border-top:1px solid var(--line)}.stat-grid>div:nth-child(odd){border-left:0;padding-left:0}.stat-grid>div:nth-child(-n+2){border-top:0}}
+.footer-note{color:var(--soft);font-size:.9rem}
+.home-explore a{transition:background .18s,color .18s}
+
+/* 4. Next page block (only a link, never automatic) */
+.next-page{border-top:1px solid var(--line);background:#F6F4EF}
+.next-page a{display:flex;flex-direction:column;gap:6px;padding:44px 0;color:var(--text);text-decoration:none}
+.next-page strong{font-size:clamp(2rem,5vw,3.6rem);letter-spacing:-.05em;line-height:1.05;transition:color .2s,transform .2s}
+.next-page a:hover strong{color:var(--lime);transform:translateX(8px)}
+.next-page .smallcap{color:var(--lime)}
+
+/* 5. Small polish */
+.dark-surface .btn-ghost,.btn-ghost{border-color:rgba(27,48,34,0.18)!important}
+.btn-ghost:hover{border-color:var(--lime)!important;color:var(--lime)!important}
+.project-card .tag,.tag{white-space:nowrap}
+.resume-icon{font-weight:800;letter-spacing:.06em}
+a,button{-webkit-tap-highlight-color:transparent}
+.hero-mobile-photo img{object-position:50% 12%!important}
