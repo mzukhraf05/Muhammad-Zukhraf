@@ -46,3 +46,15 @@ html .site-footer .text-acid{color:var(--p)!important;-webkit-text-fill-color:va
 html body .dialog .close-btn,html body button.close-btn{color:var(--p)!important;-webkit-text-fill-color:var(--p)}
 html body .spotlight-card,html body .spotlight-card.reveal{background:var(--f)!important}
 html body .spotlight-card *{color:var(--p)!important;-webkit-text-fill-color:var(--p);background-color:transparent!important}
+
+html .project-card .hook{flex:0 0 auto!important;margin-bottom:18px!important}
+html .project-card .tags{margin-top:auto}
+html .evidence-cover.no-evidence{background:var(--f)!important;display:grid;place-items:center;text-align:center;padding:64px 28px 28px;height:100%}
+html .evidence-cover.no-evidence span{color:var(--p)!important;-webkit-text-fill-color:var(--p);font:italic 1.8rem/1.25 Fraunces,Georgia,serif}
+/* project cards: full image below its label, tidy three-line summary */
+.project-card .cover{display:block;position:relative;padding-top:58px}
+.project-card .card-corner{top:14px!important;bottom:auto!important;left:16px!important}
+.project-card .evidence-cover img{object-fit:contain!important}
+.project-card .hook{display:-webkit-box!important;-webkit-box-orient:vertical;-webkit-line-clamp:3!important;line-clamp:3;overflow:hidden!important;max-height:5.1em;line-height:1.7}
+.project-card .cover .evidence-cover{height:250px!important;min-height:0!important;overflow:hidden;padding:0!important}
+.project-card .cover .evidence-cover img{width:100%!important;height:100%!important;min-height:0!important;max-height:100%!important;padding:0!important;transform:none!important}
