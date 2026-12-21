@@ -7,7 +7,7 @@
  --white:#F6F4EF; --shadow:0 22px 65px rgba(27,48,34,0.14);
 }
 html{background:#F6F4EF;color-scheme:dark;scroll-behavior:smooth}
-body{background:var(--milk);color:var(--ink);line-height:1.65}
+body{background:var(--milk);color:#1B3022;line-height:1.65}
 ::selection{background:#7B1C31;color:#1B3022}
 :focus-visible{outline:3px solid #7B1C31;outline-offset:3px}
 .container{width:min(1250px,calc(100% - 96px))}
@@ -119,7 +119,7 @@ body{background:var(--milk);color:var(--ink);line-height:1.65}
 .project-card .hook{color:#1B3022!important}
 .project-card .card-bottom{border-color:rgba(27,48,34,0.18)}
 .project-card .textlink{color:#1B3022}
-.tag,.skill-list .tag,.skills-panels .tag,.project-card .tag,.project-hero .tag{background:#F6F4EF!important;color:#1B3022!important;border:1px solid rgba(27,48,34,0.18)!important;opacity:1!important;text-shadow:none!important;-webkit-text-fill-color:#F6F4EF!important;font-size:.8rem}
+.tag,.skill-list .tag,.skills-panels .tag,.project-card .tag,.project-hero .tag{background:#F6F4EF!important;color:#1B3022!important;border:1px solid rgba(27,48,34,0.18)!important;opacity:1!important;text-shadow:none!important;-webkit-text-fill-color:currentColor!important;font-size:.8rem}
 .tags{gap:8px}
 .chip{background:#F6F4EF;border:1px solid rgba(27,48,34,0.18);color:#1B3022}
 .chip[aria-pressed="true"],.chip.active{background:#7B1C31!important;border-color:#7B1C31!important;color:#1B3022!important}

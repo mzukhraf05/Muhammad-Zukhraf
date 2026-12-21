@@ -35,3 +35,14 @@ h1,h2,h3{font-family:Fraunces,Georgia,serif!important;font-weight:600;letter-spa
 @media(max-width:860px){.home{grid-template-columns:minmax(0,1fr)}.home-photo{min-height:0}}
 .page-hero .text-acid,.page-hero.dark-surface .text-acid{color:var(--p)!important}
 .chip.active,.chip[aria-pressed="true"]{color:var(--p)!important}
+.people-feature{grid-template-columns:minmax(0,1fr)!important}
+.people-photo{height:auto!important;min-height:0!important}
+.people-photo img{width:100%!important;height:auto!important;min-height:0!important;aspect-ratio:16/9;object-fit:contain}
+.btn-purple,.close-btn,button[type=submit]{background:var(--b)!important;color:var(--p)!important}
+.btn-purple *,.close-btn *{color:inherit!important}
+html .tag,html .skill-list .tag{color:var(--f)!important;-webkit-text-fill-color:var(--f)!important;background:rgba(122,147,138,.22)!important}
+html .page-hero .eyebrow{background:transparent!important;color:var(--p)!important}
+html .site-footer .text-acid{color:var(--p)!important;-webkit-text-fill-color:var(--p)}
+html body .dialog .close-btn,html body button.close-btn{color:var(--p)!important;-webkit-text-fill-color:var(--p)}
+html body .spotlight-card,html body .spotlight-card.reveal{background:var(--f)!important}
+html body .spotlight-card *{color:var(--p)!important;-webkit-text-fill-color:var(--p);background-color:transparent!important}
